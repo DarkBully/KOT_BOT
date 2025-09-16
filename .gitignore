@@ -1,0 +1,17 @@
+venv/
+ENV/
+
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+*.log
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbus.db
+
+.env
